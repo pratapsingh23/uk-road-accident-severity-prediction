@@ -49,7 +49,7 @@ class GraviteTrainer:
     return self
   
   def train_final_model(self):
-    print("Traning Final HistGradientBoostingClassifer on 100% data...")
+    print("Training Final HistGradientBoostingClassifer on 100% data...")
     self.pipeline  = Pipeline(steps=[
         ('hgbc', HistGradientBoostingClassifier(
             categorical_features='from_dtype',
